@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ReWear</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Open+Sans&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="css/styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/logo.png">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-logo">
+    <img src="img/logo.png" alt="logo">
+    <span>ReWear</span>
+  </div>
+  <div class="menu-icon" onclick="toggleMenu()">☰</div>
+  <ul class="nav-links" id="menu">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#problema">Problemática</a></li>
+    <li><a href="#productos">Productos</a></li>
+    <li><a href="#funciona">¿Cómo funciona?</a></li>
+    <li><a href="#beneficios">Beneficios</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+    <div class="hero-text anim anim-left">
+
+        <span class="hero-tag">Moda consciente</span>
+        <h1>Moda sostenible<br>y accesible</h1>
+        <p class="hero-sub">ReWear es la plataforma donde compras y vendes ropa de segunda mano dentro de tu comunidad.</p>
+        <p class="hero-desc">Ahorra dinero, reduce tu huella ambiental y dale una segunda vida a tus prendas.</p>
+
+        <div class="buttons">
+            <button>Explorar prendas</button>
+            <button class="btn-outline">Publicar ropa</button>
+        </div>
+
+        <div class="hero-stats">
+            <div class="hero-stat">
+                <span class="hs-numero">100+</span>
+                <span class="hs-label">Estudiantes</span>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+                <span class="hs-numero">200+</span>
+                <span class="hs-label">Prendas</span>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+                <span class="hs-numero">70%</span>
+                <span class="hs-label">Ahorro</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="hero-img anim anim-right delay-2">
+        <img src="img/hero.png" alt="hero">
+    </div>
+</section>
+
+<!-- PROBLEMA -->
+<section id="problema" class="problema-section">
+
+    <div class="problema-header anim anim-up">
+        <span class="problema-tag">¿Por qué importa?</span>
+        <h2>La moda rápida tiene un alto costo</h2>
+        <p class="problema-intro">Cada prenda que compras y descartas deja una huella invisible pero devastadora en el planeta y en tu bolsillo.</p>
+    </div>
+
+    <div class="problema-stats">
+        <div class="stat-card anim anim-up delay-1">
+            <span class="stat-numero">92M</span>
+            <span class="stat-label">toneladas de ropa desechadas cada año en el mundo</span>
+        </div>
+        <div class="stat-card anim anim-up delay-2">
+            <span class="stat-numero">2°</span>
+            <span class="stat-label">industria más contaminante del planeta, solo tras el petróleo</span>
+        </div>
+        <div class="stat-card anim anim-up delay-3">
+            <span class="stat-numero">3000L</span>
+            <span class="stat-label">de agua para fabricar un solo jean nuevo</span>
+        </div>
+    </div>
+
+    <div class="problema-cards">
+        <div class="pcard anim anim-flip delay-1">
+            <div class="pcard-icon"><img src="img/planeta.png" alt="planeta"></div>
+            <h3>Planeta en riesgo</h3>
+            <p>La industria textil produce el 10% de las emisiones globales de CO₂. Más que todos los vuelos y barcos combinados.</p>
+        </div>
+        <div class="pcard pcard-highlight anim anim-zoom delay-2">
+            <div class="pcard-icon"><img src="img/dinero.png" alt="dinero"></div>
+            <h3>Bolsillo estudiantil</h3>
+            <p>Un estudiante universitario gasta en promedio $300.000 al mes en ropa, cuando podría invertir ese dinero en su futuro.</p>
+        </div>
+        <div class="pcard anim anim-flip delay-3">
+            <div class="pcard-icon"><img src="img/ropa.png" alt="ropa"></div>
+            <h3>Ropa desperdiciada</h3>
+            <p>El 60% de las prendas se descarta antes de cumplir un año de uso. Millones de piezas en perfecto estado terminan en basureros.</p>
+        </div>
+    </div>
+
+
+
+    <!-- FRANJA IMPACTO -->
+<div class="impacto-strip">
+
+    <p class="impacto-tag">¿Por qué ReWear?</p>
+
+    <p class="impacto-frase" id="impacto-frase">
+        "ReWear nació para cambiar eso."
+    </p>
+
+    <div class="impacto-iconos">
+
+        <div class="impacto-item active" onclick="cambiarFrase(0, this)">
+            <img src="img/logo.png" alt="ReWear">
+            <span>ReWear</span>
+        </div>
+
+        <div class="impacto-item" onclick="cambiarFrase(1, this)">
+            <img src="img/sostenibilidad.png" alt="Planeta">
+            <span>Planeta</span>
+        </div>
+
+        <div class="impacto-item" onclick="cambiarFrase(2, this)">
+            <img src="img/ahorro.png" alt="Ahorro">
+            <span>Ahorro</span>
+        </div>
+
+        <div class="impacto-item" onclick="cambiarFrase(3, this)">
+            <img src="img/personas.png" alt="Comunidad">
+            <span>Comunidad</span>
+        </div>
+
+        <div class="impacto-item" onclick="cambiarFrase(4, this)">
+            <img src="img/segundavida.png" alt="Segunda vida">
+            <span>Segunda vida</span>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- PRODUCTOS -->
+<section id="productos" class="productos-section">
+
+    <div class="productos-header anim anim-up">
+        <span class="problema-tag">Disponibles ahora</span>
+        <h2>Productos destacados</h2>
+        <p class="productos-intro">Prendas en excelente estado, a precios que sí caben en tu presupuesto.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card anim anim-up delay-1">
+            <div class="card-img-wrapper">
+                <img src="img/producto1.jpg" alt="Chaqueta Vintage">
+                <span class="card-badge">Outwear</span>
+            </div>
+            <div class="card-body">
+                <h3>Chaqueta Vintage</h3>
+                <span class="card-talla">Talla M</span>
+                <div class="card-footer">
+                    <span class="card-precio">$45.000</span>
+                    <button class="card-btn">Ver más</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card anim anim-up delay-2">
+            <div class="card-img-wrapper">
+                <img src="img/producto2.jpeg" alt="Buso fresas">
+                <span class="card-badge">Top</span>
+            </div>
+            <div class="card-body">
+                <h3>Buso fresas</h3>
+                <span class="card-talla">Talla S</span>
+                <div class="card-footer">
+                    <span class="card-precio">$38.000</span>
+                    <button class="card-btn">Ver más</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card anim anim-up delay-3">
+            <div class="card-img-wrapper">
+                <img src="img/producto3.jpg" alt="Jeans Mom Fit">
+                <span class="card-badge">Pantalón</span>
+            </div>
+            <div class="card-body">
+                <h3>Jeans Mom Fit</h3>
+                <span class="card-talla">Talla 28</span>
+                <div class="card-footer">
+                    <span class="card-precio">$35.000</span>
+                    <button class="card-btn">Ver más</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card anim anim-up delay-4">
+            <div class="card-img-wrapper">
+                <img src="img/producto4.jpeg" alt="Falda Aesthetic">
+                <span class="card-badge">Falda</span>
+            </div>
+            <div class="card-body">
+                <h3>Falda Aesthetic</h3>
+                <span class="card-talla">Talla S</span>
+                <div class="card-footer">
+                    <span class="card-precio">$28.000</span>
+                    <button class="card-btn">Ver más</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="anim anim-up delay-2">
+        <button class="ver-mas">Ver todos los productos</button>
+    </div>
+
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section id="funciona" class="funciona-section">
+
+    <div class="funciona-header anim anim-up">
+        <span class="problema-tag">Súper fácil</span>
+        <h2>¿Cómo funciona?</h2>
+        <p class="funciona-intro">En tres simples pasos puedes comprar o vender ropa y ser parte del cambio.</p>
+    </div>
+
+    <div class="funciona-steps">
+
+        <div class="fstep anim anim-up delay-1">
+            <div class="fstep-numero">01</div>
+            <div class="fstep-icono">
+                <img src="img/publicar.png" alt="Publicar">
+            </div>
+            <h3>Publica tu ropa</h3>
+            <p>Toma fotos de tus prendas, agrega una descripción y súbelas en segundos.</p>
+        </div>
+
+        <div class="fstep-flecha anim anim-up delay-2">→</div>
+
+        <div class="fstep anim anim-up delay-2">
+            <div class="fstep-numero">02</div>
+            <div class="fstep-icono">
+                <img src="img/conectar.png" alt="Conectar">
+            </div>
+            <h3>Conecta</h3>
+            <p>Otros estudiantes descubren tus prendas y se ponen en contacto contigo fácilmente.</p>
+        </div>
+
+        <div class="fstep-flecha anim anim-up delay-3">→</div>
+
+        <div class="fstep anim anim-up delay-3">
+            <div class="fstep-numero">03</div>
+            <div class="fstep-icono">
+                <img src="img/vender.png" alt="Vender">
+            </div>
+            <h3>Vende</h3>
+            <p>Cierra el trato, recibe tu dinero y dale una segunda vida a tu ropa.</p>
+        </div>
+
+    </div>
+
+    <div class="funciona-cta anim anim-up delay-3">
+        <button>Empieza ahora</button>
+    </div>
+
+</section>
+
+<!-- BENEFICIOS -->
+<section id="beneficios" class="beneficios-section">
+
+    <div class="beneficios-header anim anim-up">
+        <span class="problema-tag">¿Por qué elegirnos?</span>
+        <h2>Beneficios que te van a enamorar</h2>
+        <p class="beneficios-intro">ReWear no es solo una app de ropa usada — es un movimiento que te ahorra dinero, cuida el planeta y te conecta con tu comunidad.</p>
+    </div>
+
+    <div class="beneficios-grid">
+
+        <div class="bcard anim anim-up delay-1">
+            <div class="bcard-icon" style="background: #fde8e5;">💰</div>
+            <h3>Ropa más económica</h3>
+            <p>Consigue prendas de calidad hasta un 70% más baratas que en tiendas. Tu bolsillo lo va a agradecer.</p>
+            <span class="bcard-tag">Ahorro real</span>
+        </div>
+
+        <div class="bcard anim anim-up delay-2">
+            <div class="bcard-icon" style="background: #e8f5e9;">🌱</div>
+            <h3>Reduce la contaminación</h3>
+            <p>Cada prenda que reutilizas evita kilos de CO₂ y litros de agua desperdiciados. Pequeña acción, gran impacto.</p>
+            <span class="bcard-tag">Eco-friendly</span>
+        </div>
+
+        <div class="bcard anim anim-up delay-3">
+            <div class="bcard-icon" style="background: #fff3e0;">♻️</div>
+            <h3>Aprovecha tus prendas</h3>
+            <p>Esa ropa que ya no usas tiene valor. Véndela, gana dinero y libera espacio en tu closet al mismo tiempo.</p>
+            <span class="bcard-tag">Gana vendiendo</span>
+        </div>
+
+        <div class="bcard anim anim-up delay-4">
+            <div class="bcard-icon" style="background: #fce4ec;">🎓</div>
+            <h3>Comunidad universitaria</h3>
+            <p>Conecta con estudiantes de tu universidad. Compra y vende con personas de confianza de tu entorno.</p>
+            <span class="bcard-tag">Comunidad</span>
+        </div>
+
+        <div class="bcard anim anim-up delay-3">
+            <div class="bcard-icon" style="background: #e3f2fd;">📱</div>
+            <h3>Plataforma fácil de usar</h3>
+            <p>En minutos puedes publicar o encontrar lo que buscas. Sin complicaciones, sin pasos innecesarios.</p>
+            <span class="bcard-tag">Super intuitivo</span>
+        </div>
+
+        <div class="bcard anim anim-up delay-4">
+            <div class="bcard-icon" style="background: #f3e5f5;">👗</div>
+            <h3>Variedad de estilos y tallas</h3>
+            <p>Desde aesthetic hasta casual, desde XS hasta XL. Encuentra tu estilo sin importar tu talla.</p>
+            <span class="bcard-tag">Para todos</span>
+        </div>
+
+    </div>
+
+    <div class="beneficios-cta anim anim-up delay-3">
+        <div class="beneficios-numero">
+            <span class="bn-numero" data-meta="100" data-sufijo="+">0+</span>
+            <span class="bn-label">estudiantes ya hacen parte</span>
+        </div>
+        <div class="beneficios-numero">
+            <span class="bn-numero" data-meta="200" data-sufijo="+">0+</span>
+            <span class="bn-label">prendas publicadas</span>
+        </div>
+        <div class="beneficios-numero">
+            <span class="bn-numero" data-meta="0" data-sufijo="">0</span>
+            <span class="bn-label">costo de registro</span>
+        </div>
+    </div>
+
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="testimonios-section">
+
+    <div class="testimonios-header anim anim-up">
+        <span class="problema-tag">Lo que dicen</span>
+        <h2>Estudiantes que ya son parte</h2>
+    </div>
+
+    <div class="testimonios-grid">
+
+        <div class="tcard anim anim-up delay-1">
+            <div class="tcard-estrellas">★★★★★</div>
+            <p>"Vendí 4 prendas en una semana y saqué para los pasajes del semestre. No puedo creer que no existía esto antes."</p>
+            <div class="tcard-autor">
+                <div class="tcard-avatar">S</div>
+                <div>
+                    <strong>Sofía M.</strong>
+                    <span>Diseño de Modas</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="tcard tcard-destacada anim anim-up delay-2">
+            <div class="tcard-estrellas">★★★★★</div>
+            <p>"Encontré una chaqueta vintage increíble por $40.000. En cualquier tienda me hubiera costado el triple. ReWear es genial."</p>
+            <div class="tcard-autor">
+                <div class="tcard-avatar">C</div>
+                <div>
+                    <strong>Stiven E.</strong>
+                    <span>Administración</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="tcard anim anim-up delay-3">
+            <div class="tcard-estrellas">★★★★★</div>
+            <p>"Me encanta que puedo comprarle a compañeros de mi universidad. Es seguro, fácil y encima ayudo al planeta."</p>
+            <div class="tcard-autor">
+                <div class="tcard-avatar">A</div>
+                <div>
+                    <strong>Enrique C.</strong>
+                    <span>Ingeniería de Sistemas</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer id="contacto">
+
+    <div class="footer-main">
+
+        <!-- Logo y descripción -->
+        <div class="footer-brand">
+            <div class="footer-logo">
+                <img src="img/logo.png" alt="ReWear">
+                <span>ReWear</span>
+            </div>
+            <p class="footer-desc">Moda accesible y sostenible para la comunidad universitaria. Compra, vende y cuida el planeta.</p>
+            <div class="footer-redes">
+                <a href="https://www.tiktok.com/@diegojara62" target="_blank" class="red-icon" aria-label="TikTok">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.17 8.17 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/></svg>
+</a>
+
+<a href="https://www.instagram.com/diegojara8615?igsh=MXZib25kbGtpMXlwdw==" target="_blank" class="red-icon" aria-label="Instagram">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+</a>
+
+<a href="https://wa.me/573219928248" target="_blank" class="red-icon" aria-label="WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.51 5.833L.057 23.077a.75.75 0 0 0 .921.921l5.244-1.453A11.953 11.953 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.713 9.713 0 0 1-4.953-1.354l-.355-.211-3.685 1.02 1.02-3.684-.211-.355A9.713 9.713 0 0 1 2.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/></svg>
+</a>
+            </div>
+        </div>
+
+        <!-- Contacto -->
+        <div class="footer-col">
+    <h4>Escríbenos</h4>
+    <form class="footer-form" onsubmit="enviarFormulario(event)">
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu correo" required>
+        <textarea placeholder="Tu mensaje" rows="3" required></textarea>
+        <button type="submit" class="footer-btn">Enviar mensaje</button>
+    </form>
+</div>
+
+        <!-- Links rápidos -->
+        <div class="footer-col">
+            <h4>Explorar</h4>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#problema">Problemática</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#funciona">¿Cómo funciona?</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 ReWear — Todos los derechos reservados</p>
+        <p>Hecho con ❤️ por estudiantes, para estudiantes</p>
+    </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+<!-- WHATSAPP FLOTANTE -->
+<a href="https://wa.me/573219928248" target="_blank" class="whatsapp-flotante" aria-label="WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="white">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+        <path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.51 5.833L.057 23.077a.75.75 0 0 0 .921.921l5.244-1.453A11.953 11.953 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.713 9.713 0 0 1-4.953-1.354l-.355-.211-3.685 1.02 1.02-3.684-.211-.355A9.713 9.713 0 0 1 2.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/>
+    </svg>
+</a>
+
+</body>
+</html>
